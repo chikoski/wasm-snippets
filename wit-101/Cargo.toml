@@ -1,0 +1,11 @@
+[package]
+name = "wit-101-hello-world"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+ferris-says = "0.3.2"
+wit-bindgen = "0.64.1"

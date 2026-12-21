@@ -1,0 +1,9 @@
+package example:name@0.1.0;
+
+interface name-provider {
+    name: func() -> string;
+}
+
+world default {
+    export name-provider;
+}

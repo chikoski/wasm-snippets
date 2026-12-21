@@ -1,0 +1,22 @@
+package example:ownership@0.1.0;
+
+interface types {
+    enum filter-type {
+        none,
+        sub,
+        up,
+        average,
+        paeth,
+    }
+
+    record scan-line {
+        filter-type: filter-type,
+        data: list<u8>,
+    }
+}
+
+world pattern-param {
+    use types.{scan-line};
+    import notify: func(line: scan-line);
+    export run: func(data: list<u8>);
+}

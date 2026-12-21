@@ -1,0 +1,17 @@
+package component:fraction;
+
+interface fraction {
+    record fraction {
+        denominator: u32,
+        numerator: u32,
+    }
+
+    from-u32: func(value: u32) -> fraction;
+    into-f32: func(value: fraction) -> f32;
+    add: func(a: fraction, b: fraction) -> fraction;
+    reduce: func(value: fraction) -> fraction;
+}
+
+world fraction-component {
+    export fraction;
+}

@@ -1,0 +1,16 @@
+package example:grep;
+
+interface filter {
+    record line {
+        number: u32,
+        content: string,
+    }
+
+    type line-list = list<line>;
+
+    apply: func(lines: line-list) -> option<line-list>;
+}
+
+world guest {
+    export filter;
+}

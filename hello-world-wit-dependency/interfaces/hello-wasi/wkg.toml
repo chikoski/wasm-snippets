@@ -1,0 +1,5 @@
+# ローカル開発時の依存解決例
+# OCI レジストリー上のパッケージを参照する場合は、この [overrides] セクションを外して
+# wkg fetch または wkg wit build を実行します。
+[overrides]
+"example:name" = { path = "../name" }

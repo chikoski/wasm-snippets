@@ -1,0 +1,9 @@
+package example:composed@0.1.0;
+
+let provider = new example:name-impl { ... };
+let app = new example:hello-wasi-cli {
+    "example:name/name-provider@0.1.0": provider["example:name/name-provider@0.1.0"],
+    ...
+};
+
+export app...;

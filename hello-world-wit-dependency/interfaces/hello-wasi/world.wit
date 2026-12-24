@@ -1,0 +1,5 @@
+package example:hello-wasi@0.1.0;
+
+world default {
+    import example:name/name-provider@0.1.0;
+}

@@ -1,0 +1,4 @@
+rust is great
+hello wasm component
+goodbye legacy abi
+another wasm example

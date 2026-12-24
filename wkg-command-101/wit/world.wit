@@ -1,0 +1,9 @@
+package chikoski:advent-of-spin@0.2.0;
+
+interface greeting {
+    hello: func(name: string) -> string;
+}
+
+world sample {
+    export greeting;
+}

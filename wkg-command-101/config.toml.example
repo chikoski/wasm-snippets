@@ -1,0 +1,14 @@
+# Example user-global config.toml for wasm-pkg-tools (wkg) 0.16.x
+# Linux / macOS: ~/.config/wasm-pkg/config.toml (or $XDG_CONFIG_HOME/wasm-pkg/config.toml)
+# Windows: %APPDATA%\wasm-pkg\config.toml
+#
+# Prefer `docker login` credentials or WKG_OCI_USERNAME / WKG_OCI_PASSWORD
+# instead of storing tokens in plaintext.
+
+default_registry = "ghcr.io"
+
+[registry."ghcr.io"]
+type = "oci"
+
+[registry."ghcr.io".oci]
+# auth = { username = "<github-username>", password = "<personal-access-token>" }
